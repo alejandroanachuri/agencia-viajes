@@ -1,0 +1,63 @@
+---
+import { testimonials } from '../data/testimonials';
+---
+
+<section id="testimonios" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Title -->
+    <div class="text-center mb-16">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+        Lo Que Dicen Nuestros Clientes
+      </h2>
+      <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+        Descubre las experiencias de quienes ya viajaron con nosotros
+      </p>
+    </div>
+
+    <!-- Testimonials Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {testimonials.map(testimonial => (
+        <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 relative">
+          <!-- Quote Icon -->
+          <div class="absolute top-6 left-6 text-blue-100">
+            <svg class="w-16 h-16" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+            </svg>
+          </div>
+
+          <!-- Content -->
+          <div class="relative">
+            <!-- Comment -->
+            <p class="text-gray-600 mb-6 italic relative z-10">
+              "{testimonial.comment}"
+            </p>
+
+            <!-- Author -->
+            <div class="flex items-center">
+              <!-- Photo -->
+              <div class="w-14 h-14 rounded-full overflow-hidden mr-4 border-2 border-blue-600">
+                {testimonial.photoUrl ? (
+                  <img 
+                    src={testimonial.photoUrl} 
+                    alt={testimonial.name}
+                    class="w-full h-full object-cover"
+                  />
+                ) : (
+                  <div class="w-full h-full bg-blue-600 flex items-center justify-center text-white font-bold text-lg">
+                    {testimonial.name.charAt(0)}
+                  </div>
+                )}
+              </div>
+
+              <!-- Name & Destination -->
+              <div>
+                <h4 class="font-bold text-gray-900">{testimonial.name}</h4>
+                <p class="text-sm text-blue-600 font-medium">Viajó a {testimonial.destination}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

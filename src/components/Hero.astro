@@ -1,0 +1,39 @@
+---
+---
+
+<section id="inicio" class="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
+  <!-- Background Image -->
+  <div class="absolute inset-0 z-0">
+    <img 
+      src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1920&q=80" 
+      alt="Viaje aventura" 
+      class="w-full h-full object-cover"
+    />
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-r from-black/70 to-black/40"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
+    <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+      Descubre el mundo con nosotros
+    </h1>
+    <p class="text-lg sm:text-xl md:text-2xl mb-10 text-gray-200 max-w-2xl mx-auto">
+      Creamos experiencias de viaje únicas e inolvidable. 
+      Déjate llevar por la aventura y descubre destinos que cambiarán tu forma de ver el mundo.
+    </p>
+    <a 
+      href="#destinos" 
+      class="inline-block bg-blue-600 hover:bg-blue-700 text-white text-lg font-semibold px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-105 hover:shadow-lg"
+    >
+      Explorar destinos
+    </a>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+    <svg class="w-8 h-8 text-white/70" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+    </svg>
+  </div>
+</section>

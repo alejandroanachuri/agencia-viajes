@@ -1,0 +1,29 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Hero from '../components/Hero.astro';
+import Destinations from '../components/Destinations.astro';
+import Benefits from '../components/Benefits.astro';
+import Testimonials from '../components/Testimonials.astro';
+import CTA from '../components/CTA.astro';
+import ContactForm from '../components/ContactForm.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout 
+  title="Agencia de Viajes - Descubre el Mundo con ViajesMundo"
+  description="Agencia de viajes especializada en experiencias únicas. Descubre destinos increíbles: París, Roma, Bali, Patagonia, Japón. Atención personalizada y mejores precios garantizados."
+>
+  <Navbar />
+  
+  <main>
+    <Hero />
+    <Destinations />
+    <Benefits />
+    <Testimonials />
+    <CTA />
+    <ContactForm />
+  </main>
+
+  <Footer />
+</Layout>
