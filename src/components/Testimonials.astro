@@ -19,7 +19,7 @@ import { testimonials } from '../data/testimonials';
       {testimonials.map(testimonial => (
         <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 relative">
           <!-- Quote Icon -->
-          <div class="absolute top-6 left-6 text-blue-100">
+          <div class="absolute top-6 left-6 text-primary-100">
             <svg class="w-16 h-16" fill="currentColor" viewBox="0 0 24 24">
               <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
             </svg>
@@ -35,7 +35,7 @@ import { testimonials } from '../data/testimonials';
             <!-- Author -->
             <div class="flex items-center">
               <!-- Photo -->
-              <div class="w-14 h-14 rounded-full overflow-hidden mr-4 border-2 border-blue-600">
+              <div class="w-14 h-14 rounded-full overflow-hidden mr-4 border-2 border-primary-600">
                 {testimonial.photoUrl ? (
                   <img 
                     src={testimonial.photoUrl} 
@@ -43,7 +43,7 @@ import { testimonials } from '../data/testimonials';
                     class="w-full h-full object-cover"
                   />
                 ) : (
-                  <div class="w-full h-full bg-blue-600 flex items-center justify-center text-white font-bold text-lg">
+                  <div class="w-full h-full bg-primary-600 flex items-center justify-center text-white font-bold text-lg">
                     {testimonial.name.charAt(0)}
                   </div>
                 )}
@@ -52,7 +52,7 @@ import { testimonials } from '../data/testimonials';
               <!-- Name & Destination -->
               <div>
                 <h4 class="font-bold text-gray-900">{testimonial.name}</h4>
-                <p class="text-sm text-blue-600 font-medium">Viajó a {testimonial.destination}</p>
+                <p class="text-sm text-primary-600 font-medium">Viajó a {testimonial.destination}</p>
               </div>
             </div>
           </div>

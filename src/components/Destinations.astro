@@ -34,7 +34,7 @@ const formatPrice = (price: number, currency: string) => {
               class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
               loading="lazy"
             />
-            <div class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+            <div class="absolute top-4 right-4 bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
               {formatPrice(destination.price, destination.currency)}
             </div>
           </div>
@@ -48,7 +48,7 @@ const formatPrice = (price: number, currency: string) => {
               {destination.description}
             </p>
             <button 
-              class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 rounded-lg transition-colors duration-200"
+              class="w-full bg-primary-600 hover:bg-primary-700 text-white font-medium py-3 rounded-lg transition-colors duration-200"
               onclick={`alert('Más información sobre ${destination.name} - ¡Pronto disponible!')`}
             >
               Ver más

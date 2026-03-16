@@ -26,7 +26,7 @@ import { destinations } from '../data/destinations';
           id="nombre" 
           name="nombre" 
           required
-          class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition-colors outline-none"
+          class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-colors outline-none"
           placeholder="Tu nombre"
         />
         <p class="error-message text-red-500 text-sm mt-1 hidden">Por favor, ingresa tu nombre</p>
@@ -42,7 +42,7 @@ import { destinations } from '../data/destinations';
           id="email" 
           name="email" 
           required
-          class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition-colors outline-none"
+          class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-colors outline-none"
           placeholder="tu@email.com"
         />
         <p class="error-message text-red-500 text-sm mt-1 hidden">Por favor, ingresa un correo electrónico válido</p>
@@ -56,7 +56,7 @@ import { destinations } from '../data/destinations';
         <select 
           id="destino" 
           name="destino"
-          class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition-colors outline-none bg-white"
+          class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-colors outline-none bg-white"
         >
           <option value="">Selecciona un destino</option>
           {destinations.map(destination => (
@@ -76,7 +76,7 @@ import { destinations } from '../data/destinations';
           name="mensaje" 
           required
           rows="5"
-          class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition-colors outline-none resize-none"
+          class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-colors outline-none resize-none"
           placeholder="¿En qué podemos ayudarte?"
         ></textarea>
         <p class="error-message text-red-500 text-sm mt-1 hidden">Por favor, ingresa tu mensaje</p>
@@ -85,7 +85,7 @@ import { destinations } from '../data/destinations';
       <!-- Submit Button -->
       <button 
         type="submit" 
-        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 rounded-lg transition-colors duration-200"
+        class="w-full bg-primary-600 hover:bg-primary-700 text-white font-semibold py-4 rounded-lg transition-colors duration-200"
       >
         Enviar mensaje
       </button>
